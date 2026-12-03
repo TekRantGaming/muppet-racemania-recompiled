@@ -14,6 +14,7 @@
 [![Downloads](https://img.shields.io/github/downloads/TekRantGaming/muppet-racemania-recompiled/total?style=flat-square&color=d62300&labelColor=1a0c04)](https://github.com/TekRantGaming/muppet-racemania-recompiled/releases)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-5b7a8c?style=flat-square&labelColor=1a0c04)
 ![Discs](https://img.shields.io/badge/discs-USA%20%7C%20Europe-f25c1f?style=flat-square&labelColor=1a0c04)
+[![Licence](https://img.shields.io/badge/licence-GPL%203.0-6b3a4a?style=flat-square&labelColor=1a0c04)](LICENSE)
 
 <br>
 
@@ -230,6 +231,15 @@ Until now the only way to play it was on a PlayStation or an emulator. This port
 See [BUILDING.md](BUILDING.md). The game code is generated from each disc's own program, so building needs your own disc too. It is never committed.
 
 </details>
+
+## License
+
+The port's own source code is licensed under the [**GNU General Public License version 3**](LICENSE) (GPL 3.0 only).
+
+- **Additional permission** (section 7 of the GPL): you may combine this code with the game's recompiled code and psxrecomp, and share the result, even though they are under other licences. The GPL still applies to the port's own code.
+- [psxrecomp](https://github.com/mstan/psxrecomp) (in `psxrecomp`) is under the [PolyForm Noncommercial License 1.0.0](https://github.com/mstan/psxrecomp/blob/master/LICENSE). So are the files this repository started from, which come from psxrecomp's game template (commit `9530bc1`: `CMakeLists.txt`, `codegen_setup.c`, `codegen_setup.h`, `psx_symbols.h`, `scripts/package_release.sh`, `tools/sync_symbols.py`, the psxrecomp icons in `assets` and the project files beside them), with the changes made to them since. Every build of the game includes psxrecomp, so the port as a whole is for non-commercial use only.
+- The game's data and the recompiled code made from the game's executable are not part of this repository and are not covered by this licence.
+- Third party code keeps its own licence: the [TRG Launcher](https://github.com/TekRantGaming/trg-launcher) (in `third_party/trg-launcher`), and the notices of everything the release is built from come with the download, in the `licenses` folder.
 
 ## Credits
 
